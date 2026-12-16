@@ -1,0 +1,6 @@
+OLAP Operation,Records Generated,Output File
+Roll-Up,16,olap_rollup.csv
+Drill-Down,2060,olap_drilldown.csv
+Slice,13,olap_slice.csv
+Dice,240,olap_dice.csv
+Pivot,13,olap_pivot.csv
